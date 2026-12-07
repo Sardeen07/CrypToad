@@ -18,7 +18,7 @@ struct CrypToadApp: App {
             RootView()
                 .environment(store)
                 .environment(lock)
-                .preferredColorScheme(.dark)
+                .tint(Theme.brand)
         }
     }
 }
